@@ -46,13 +46,6 @@ figcaption{padding:6px;font-size:13px;font-weight:500}
 .back{height:26px;flex:none}
 .back::after{content:"";display:block;width:36%;height:4px;margin:auto;border-radius:4px;background:#fff}
 .cta{display:flex;flex-direction:column;align-items:center;gap:.6dvh}
-.hint{font-size:14px;font-weight:700;color:#2dffa8;text-shadow:0 0 10px #2dffa8}
-.hint::after{content:" ↓";display:inline-block;animation:hop .6s ease-in-out infinite alternate}
-@keyframes hop{to{transform:translateY(4px)}}
-.btn{display:block;-webkit-tap-highlight-color:transparent;line-height:0;animation:beat 1.4s ease-in-out infinite}
-.btn img{height:clamp(68px,10.5dvh,88px)}
-@keyframes beat{0%,60%,100%{transform:scale(1)}30%{transform:scale(1.08)}}
-.btn:active{filter:brightness(1.4)}
 footer{font-size:11px;color:#7f8ab8}
 .splash{position:fixed;inset:0;z-index:9;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;overflow:hidden;pointer-events:none;animation:out .9s ease 3.4s forwards}
 .splash canvas{position:absolute;inset:0;width:100%;height:100%}
@@ -78,6 +71,8 @@ body::before{animation-delay:5s!important}
 @keyframes wave{to{transform:scale(3);opacity:0}}
 .app{transition:transform .15s}
 .app.press,.app:active{transform:scale(.86)}
+.soon{font-size:clamp(17px,2.8dvh,22px);font-weight:700;line-height:1.35;color:#2dffa8;text-shadow:0 0 10px #2dffa888}
+.gp{height:clamp(62px,9.5dvh,80px);width:auto}
 </style>
 </head>
 <body>
@@ -92,7 +87,7 @@ body::before{animation-delay:5s!important}
 <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
 <button class="back" type="button" aria-label="Ana ekrana dön"></button></div>
 </div></div></div>
-<div class="cta"><span class="hint">Hemen indir</span><a class="btn" href="https://play.google.com/store/apps/details?id=com.sitki.sirac" target="_blank" rel="noopener"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/tr_badge_web_generic.png" alt="Google Play’den indir" onerror="this.onerror=null;this.src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png'"></a></div>
+<div class="cta"><img class="gp" src="https://play.google.com/intl/en_us/badges/static/images/badges/tr_badge_web_generic.png" alt="Google Play" onerror="this.remove()"><p class="soon">Çok yakında<br>Google Play Store’da</p></div>
 <footer>© 2026 Karataş Games</footer>
 </main>
 <script>
